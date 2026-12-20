@@ -29,12 +29,12 @@ for (const [route, meta] of Object.entries(ROUTES)) {
     `<meta property="og:title" content="${esc(meta.title)}" />`,
     `<meta property="og:description" content="${esc(meta.description)}" />`,
     `<meta property="og:url" content="${url}" />`,
-    `<meta property="og:image" content="${company.url}/og.png" />`,
+    `<meta property="og:image" content="${company.url}/og.jpg" />`,
     `<meta property="og:image:width" content="1200" /><meta property="og:image:height" content="630" />`,
     `<meta name="twitter:card" content="summary_large_image" />`,
     `<meta name="twitter:title" content="${esc(meta.title)}" />`,
     `<meta name="twitter:description" content="${esc(meta.description)}" />`,
-    `<meta name="twitter:image" content="${company.url}/og.png" />`,
+    `<meta name="twitter:image" content="${company.url}/og.jpg" />`,
     route === '/' ? `<script type="application/ld+json">${JSON.stringify(org)}</script>` : '',
   ].join('\n    ');
   const html = template.replace('<!--head-->', head).replace('<div id="root"><!--app--></div>', `<div id="root" data-route="${route === '/404' ? '/__missing' : route}">${render(route === '/404' ? '/__missing' : route)}</div>`);
