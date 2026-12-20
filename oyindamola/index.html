@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oyindamola Ogunniran · Email & Retention Strategist for E-commerce Brands</title>
+<meta name="description" content="I help e-commerce, DTC and B2B brands make more money from the customers they already have, with email flows, smart popups and deliverability that lands in the inbox.">
+<meta property="og:title" content="Oyindamola Ogunniran · Email & Retention Strategist">
+<meta property="og:description" content="I help e-commerce brands make more money from the customers they already have.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%23241815'/><text x='32' y='44' font-family='Georgia,serif' font-size='34' text-anchor='middle' fill='%23F7F1E8'>O</text></svg>">
+<style>
+  :root{
+    --bg:#F7F1E8; --bg-2:#EFE5D7; --card:#FFFBF5;
+    --ink:#241815; --ink-2:#4A3A34; --muted:#7A6A62; --line:#E3D6C5;
+    --accent:#B4462E; --accent-2:#D9704F; --soft:#F3DDCF; --gold:#D9A441;
+    --deep:#241815; --deep-2:#33241F;
+    --radius:22px; --max:1160px;
+    --serif:"Fraunces",Georgia,"Times New Roman",serif;
+    --sans:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+  h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spacing:-.02em;line-height:1.08}
+  h2{font-size:clamp(2rem,4.2vw,3.2rem)}
+  h3{font-size:1.45rem;line-height:1.2}
+  em{font-style:italic;color:var(--accent)}
+  .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.78rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+  .eyebrow::before{content:"";width:22px;height:1.5px;background:currentColor}
+  .lead{font-size:1.15rem;color:var(--ink-2);max-width:60ch}
+  section{padding:110px 0}
+  .head{max-width:760px;margin-bottom:56px}
+  .head h2{margin:14px 0 18px}
+
+  /* buttons */
+  .btn{display:inline-flex;align-items:center;gap:10px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;padding:16px 26px;border-radius:999px;transition:transform .2s ease,background .2s ease,box-shadow .2s ease;box-shadow:0 10px 24px -10px rgba(180,70,46,.6)}
+  .btn:hover{background:#9C3B26;transform:translateY(-2px)}
+  .btn svg{width:18px;height:18px}
+  .link{font-weight:600;text-decoration:none;border-bottom:1.5px solid var(--line);padding-bottom:2px;transition:border-color .2s}
+  .link:hover{border-color:var(--accent)}
+  .cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:22px;margin-top:36px}
+
+  /* nav */
+  nav{position:sticky;top:0;z-index:50;background:rgba(247,241,232,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .3s}
+  nav.scrolled{border-color:var(--line)}
+  .nav-in{display:flex;align-items:center;justify-content:space-between;height:74px}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+  .mono{width:40px;height:40px;border-radius:12px;background:var(--deep);color:var(--bg);display:grid;place-items:center;font-family:var(--serif);font-size:1.3rem}
+  .brand b{display:block;font-family:var(--serif);font-weight:500;font-size:1.08rem;line-height:1.1}
+  .brand span{display:block;font-size:.75rem;color:var(--muted);letter-spacing:.02em}
+  .nav-links{display:flex;gap:30px;font-size:.93rem}
+  .nav-links a{text-decoration:none;color:var(--ink-2)}
+  .nav-links a:hover{color:var(--accent)}
+  .nav-cta{padding:11px 20px;font-size:.9rem;box-shadow:none}
+
+  /* hero */
+  .hero{padding:80px 0 90px;position:relative;overflow:hidden}
+  .hero::before{content:"";position:absolute;right:-180px;top:-120px;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,var(--soft) 0%,rgba(243,221,207,0) 70%);z-index:-1}
+  .hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:64px;align-items:center}
+  .hero h1{font-size:clamp(2.6rem,5.6vw,4.6rem);margin:22px 0 26px}
+  .hero .lead{font-size:1.22rem}
+  .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+  .chip{font-size:.85rem;padding:7px 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink-2)}
+
+  .result-card{background:var(--deep);color:var(--bg);border-radius:28px;padding:34px;position:relative;box-shadow:0 40px 80px -40px rgba(36,24,21,.55)}
+  .result-card .tag{display:inline-flex;gap:8px;align-items:center;font-size:.76rem;letter-spacing:.12em;text-transform:uppercase;color:#E9CDB9}
+  .result-card .tag i{width:8px;height:8px;border-radius:50%;background:var(--gold);display:inline-block}
+  .big{font-family:var(--serif);font-size:clamp(3.2rem,6vw,4.6rem);line-height:1;margin:22px 0 6px;display:flex;align-items:baseline;gap:14px}
+  .big small{font-size:1.6rem;color:#A9958B;text-decoration:line-through;text-decoration-thickness:1.5px}
+  .big .arrow{font-size:1.6rem;color:var(--gold)}
+  .result-card p{color:#D8C7BC;font-size:.98rem}
+  .bars{margin-top:26px;display:grid;gap:16px}
+  .bar-label{display:flex;justify-content:space-between;font-size:.86rem;color:#E9DCD2;margin-bottom:7px}
+  .bar-label b{font-weight:600;color:#fff}
+  .track{height:8px;border-radius:99px;background:var(--deep-2);overflow:hidden}
+  .fill{height:100%;border-radius:99px;background:linear-gradient(90deg,var(--accent-2),var(--gold));width:0;transition:width 1.4s cubic-bezier(.2,.7,.2,1)}
+  .float{position:absolute;left:-36px;bottom:-54px;background:var(--card);color:var(--ink);border-radius:18px;padding:16px 20px;box-shadow:0 20px 40px -18px rgba(36,24,21,.35);display:flex;gap:14px;align-items:center;border:1px solid var(--line)}
+  .float .n{font-family:var(--serif);font-size:1.9rem;color:var(--accent);line-height:1}
+  .float span{font-size:.82rem;color:var(--muted);line-height:1.3}
+
+  /* logos */
+  .logos{padding:34px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .logos-in{display:flex;align-items:center;gap:40px;flex-wrap:wrap;justify-content:space-between}
+  .logos small{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  .logo-list{display:flex;flex-wrap:wrap;gap:14px 44px;align-items:center}
+  .logo-list span{font-family:var(--serif);font-size:1.3rem;color:var(--ink-2);opacity:.85}
+
+  /* old vs new */
+  .compare{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  .col{border-radius:var(--radius);padding:36px}
+  .col.old{background:var(--bg-2);color:var(--ink-2)}
+  .col.new{background:var(--deep);color:var(--bg)}
+  .col h3{margin-bottom:22px}
+  .col ul{list-style:none;display:grid;gap:16px}
+  .col li{display:flex;gap:14px;align-items:flex-start}
+  .col li::before{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:.8rem;margin-top:2px}
+  .col.old li::before{content:"✕";background:#E2D3C1;color:#8D7A6E}
+  .col.new li::before{content:"✓";background:var(--accent);color:#fff}
+  .col.new li{color:#EDE1D8}
+
+  /* results */
+  .case{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;background:var(--card);border:1px solid var(--line);border-radius:30px;padding:52px}
+  .case h3{font-size:2rem;margin:14px 0 16px}
+  .case p{color:var(--ink-2)}
+  .case .did{margin-top:22px;display:grid;gap:10px;font-size:.95rem;color:var(--ink-2)}
+  .case .did div{display:flex;gap:10px}
+  .case .did div::before{content:"→";color:var(--accent);font-weight:600}
+  .stats{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .stat{background:var(--bg);border-radius:20px;padding:26px}
+  .stat .from{font-size:.88rem;color:var(--muted)}
+  .stat .to{font-family:var(--serif);font-size:2.7rem;line-height:1.05;color:var(--ink);margin:6px 0 8px}
+  .stat .to sup{font-size:1.1rem;color:var(--accent);vertical-align:top;margin-left:4px}
+  .stat p{font-size:.9rem;color:var(--ink-2);line-height:1.45}
+  .brands{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+  .brand-card{border:1px solid var(--line);border-radius:18px;padding:22px;background:var(--bg)}
+  .brand-card b{font-family:var(--serif);font-weight:500;font-size:1.15rem;display:block;margin-bottom:6px}
+  .brand-card span{font-size:.88rem;color:var(--muted)}
+
+  /* story */
+  .story{background:var(--bg-2)}
+  .story-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:72px;align-items:start}
+  .portrait{position:sticky;top:110px}
+  .portrait .frame{aspect-ratio:4/5;border-radius:28px;background:linear-gradient(160deg,var(--soft),#E5C6B1);display:grid;place-items:center;overflow:hidden;position:relative}
+  .portrait .frame img{width:100%;height:100%;object-fit:cover}
+  .portrait .frame .initial{font-family:var(--serif);font-size:9rem;color:rgba(36,24,21,.18)}
+  .portrait .sig{margin-top:22px}
+  .portrait .sig b{font-family:var(--serif);font-weight:500;font-size:1.4rem;display:block}
+  .portrait .sig span{color:var(--muted);font-size:.92rem}
+  .chapters{display:grid;gap:18px}
+  .chapter{background:var(--card);border-radius:var(--radius);padding:34px 36px;border:1px solid var(--line)}
+  .chapter .step{font-size:.78rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+  .chapter h3{margin:10px 0 12px}
+  .chapter p{color:var(--ink-2)}
+  .chapter p+p{margin-top:12px}
+  .quote{font-family:var(--serif);font-style:italic;font-size:1.5rem;line-height:1.35;color:var(--ink);padding:10px 0 0 24px;border-left:3px solid var(--accent);margin-top:12px}
+
+  /* promise */
+  .promise{background:var(--deep);color:var(--bg);position:relative;overflow:hidden}
+  .promise::after{content:"";position:absolute;left:-200px;bottom:-260px;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,rgba(180,70,46,.35),rgba(180,70,46,0) 70%)}
+  .promise .eyebrow{color:var(--gold)}
+  .promise .lead{color:#D8C7BC}
+  .promise-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;position:relative;z-index:1}
+  .p-item{background:var(--deep-2);border:1px solid #47332C;border-radius:var(--radius);padding:30px}
+  .p-item .ic{width:44px;height:44px;border-radius:14px;background:rgba(217,164,65,.14);color:var(--gold);display:grid;place-items:center;margin-bottom:18px}
+  .p-item .ic svg{width:22px;height:22px}
+  .p-item h3{font-size:1.2rem;margin-bottom:8px;color:#fff}
+  .p-item p{font-size:.95rem;color:#CDBBAF}
+  .pledge{position:relative;z-index:1;margin-top:26px;border-radius:26px;padding:44px;background:linear-gradient(135deg,var(--accent),#8F3522);display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center}
+  .pledge p{font-family:var(--serif);font-size:clamp(1.4rem,2.6vw,2rem);line-height:1.3;color:#fff}
+  .pledge small{display:block;font-family:var(--sans);font-size:.9rem;color:#F6D9CB;margin-top:14px}
+  .pledge .btn{background:#fff;color:var(--accent);box-shadow:none}
+  .pledge .btn:hover{background:var(--bg)}
+
+  /* offers */
+  .offers{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:o}
+  .offer{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:36px;display:flex;flex-direction:column;position:relative}
+  .offer.feat{border-color:var(--accent);box-shadow:0 30px 60px -36px rgba(180,70,46,.55)}
+  .offer .num{font-family:var(--serif);font-size:3rem;color:var(--soft);line-height:1;-webkit-text-stroke:1px var(--accent);color:transparent}
+  .offer h3{font-size:1.8rem;margin:18px 0 6px}
+  .offer .kind{font-size:.86rem;color:var(--accent);font-weight:600}
+  .offer > p{color:var(--ink-2);margin:16px 0 20px}
+  .offer ul{list-style:none;display:grid;gap:10px;font-size:.94rem;color:var(--ink-2);margin-bottom:28px}
+  .offer li{display:flex;gap:10px}
+  .offer li::before{content:"";flex:none;width:6px;height:6px;border-radius:50%;background:var(--accent);margin-top:10px}
+  .offer .go{margin-top:auto;font-weight:600;text-decoration:none;color:var(--accent);display:inline-flex;gap:8px;align-items:center}
+  .badge{position:absolute;top:22px;right:22px;font-size:.72rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;background:var(--accent);color:#fff;border-radius:99px;padding:5px 11px}
+  .flow{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:34px;flex-wrap:wrap;color:var(--muted);font-size:.95rem}
+  .flow b{color:var(--ink);font-family:var(--serif);font-weight:500;font-size:1.2rem}
+  .flow i{font-style:normal;color:var(--accent)}
+
+  /* toolkit */
+  .tools{padding:70px 0;border-top:1px solid var(--line)}
+  .tools-in{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px;align-items:center}
+  .tool-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .tool{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;text-align:center;font-weight:600;font-size:.95rem}
+  .tool span{display:block;font-weight:400;font-size:.78rem;color:var(--muted)}
+
+  /* faq */
+  .faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px}
+  details{border-bottom:1px solid var(--line);padding:24px 0}
+  details:first-child{border-top:1px solid var(--line)}
+  summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;font-family:var(--serif);font-size:1.25rem;font-weight:500}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";font-family:var(--sans);font-size:1.5rem;color:var(--accent);line-height:1;transition:transform .25s}
+  details[open] summary::after{transform:rotate(45deg)}
+  details p{margin-top:14px;color:var(--ink-2);max-width:62ch}
+
+  /* final */
+  .final{padding:0 0 110px}
+  .final-card{background:var(--deep);color:var(--bg);border-radius:36px;padding:80px 60px;text-align:center;position:relative;overflow:hidden}
+  .final-card::before{content:"";position:absolute;inset:auto -10% -60% -10%;height:120%;background:radial-gradient(ellipse at center,rgba(217,112,79,.35),transparent 60%)}
+  .final-card > *{position:relative}
+  .final-card h2{max-width:20ch;margin:16px auto 20px}
+  .final-card .lead{margin:0 auto;color:#D8C7BC}
+  .final-card .eyebrow{color:var(--gold)}
+  .final-card .cta-row{justify-content:center}
+  .final-card .link{color:#F3E7DD;border-color:#5A443B}
+  .contact-line{margin-top:34px;display:flex;justify-content:center;gap:28px;flex-wrap:wrap;font-size:.95rem;color:#CDBBAF}
+  .contact-line a{color:#F3E7DD;text-decoration:none}
+  .contact-line a:hover{color:var(--gold)}
+
+  footer{padding:34px 0 50px;color:var(--muted);font-size:.88rem}
+  .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+  /* reveal */
+  .r{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+  .r.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.r{opacity:1;transform:none;transition:none}.fill{transition:none}html{scroll-behavior:auto}}
+
+  @media (max-width:980px){
+    section{padding:80px 0}
+    .nav-links{display:none}
+    .hero-grid,.case,.story-grid,.tools-in,.faq-grid{grid-template-columns:1fr;gap:44px}
+    .compare,.offers,.promise-grid{grid-template-columns:1fr}
+    .brands{grid-template-columns:1fr}
+    .portrait{position:static;max-width:380px}
+    .pledge{grid-template-columns:1fr}
+    .float{left:16px}
+    .case{padding:34px}
+  }
+  @media (max-width:560px){
+    body{font-size:16px}
+    .wrap{padding:0 20px}
+    .stats{grid-template-columns:1fr 1fr;gap:10px}
+    .stat{padding:18px}
+    .stat .to{font-size:2rem}
+    .brand span{display:none}
+    .nav-cta{padding:10px 16px;font-size:.84rem;white-space:nowrap}
+    .portrait .frame{aspect-ratio:1/1;max-width:200px}
+    .portrait .frame .initial{font-size:5rem}
+    .result-card{padding:26px}
+    .float{position:static;margin-top:16px}
+    .final-card{padding:60px 24px}
+    .tool-grid{grid-template-columns:1fr 1fr}
+    .pledge{padding:30px}
+  }
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <div class="wrap nav-in">
+    <a href="#top" class="brand">
+      <div class="mono">O</div>
+      <div><b>Oyindamola Ogunniran</b><span>Email &amp; Retention Strategist</span></div>
+    </a>
+    <div class="nav-links">
+      <a href="#results">Results</a>
+      <a href="#story">My story</a>
+      <a href="#promise">My promise</a>
+      <a href="#work">Work with me</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <a class="btn nav-cta" href="#contact">Free email audit</a>
+  </div>
+</nav>
+
+<main id="top">
+
+<!-- HERO -->
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div class="r">
+      <span class="eyebrow">Email &amp; Retention Strategist · E-commerce, DTC &amp; B2B</span>
+      <h1>I help e-commerce brands make more money from the customers they <em>already have.</em></h1>
+      <p class="lead">You've paid to win every customer on your list. I build the email system that brings them back: lifecycle flows, popups that actually convert, and deliverability that keeps you out of spam.</p>
+      <div class="cta-row">
+        <a class="btn" href="#contact">Get a free email audit
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="link" href="#results">See the Babybliss results</a>
+      </div>
+      <div class="chips">
+        <span class="chip">Klaviyo</span><span class="chip">Shopify</span><span class="chip">Lifecycle flows</span><span class="chip">SPF · DKIM · DMARC</span>
+      </div>
+    </div>
+
+    <div class="r" style="position:relative">
+      <div class="result-card">
+        <span class="tag"><i></i>Client result · Babybliss</span>
+        <div class="big"><small>18%</small><span class="arrow">→</span>34%</div>
+        <p>Share of total store revenue coming from email, in 90 days.</p>
+        <div class="bars">
+          <div>
+            <div class="bar-label"><span>Cart recovery</span><b>12% → 22%</b></div>
+            <div class="track"><div class="fill" data-w="64"></div></div>
+          </div>
+          <div>
+            <div class="bar-label"><span>Popup opt-ins</span><b>2.8% → 6.4%</b></div>
+            <div class="track"><div class="fill" data-w="78"></div></div>
+          </div>
+          <div>
+            <div class="bar-label"><span>Welcome email open rate</span><b>48%</b></div>
+            <div class="track"><div class="fill" data-w="48"></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="float">
+        <div class="n">2.3×</div>
+        <span>popup opt-in<br>rate</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- LOGOS -->
+<div class="logos">
+  <div class="wrap logos-in">
+    <small>Brands I've worked with</small>
+    <div class="logo-list">
+      <span>Babybliss</span><span>T-Space Mall</span><span>The Travel Bra Company</span><span>Shanaè Monèt</span>
+    </div>
+  </div>
+</div>
+
+<!-- OLD VS NEW -->
+<section id="problem">
+  <div class="wrap">
+    <div class="head r">
+      <span class="eyebrow">The problem</span>
+      <h2>Most brands treat email like a megaphone. <em>It's a relationship.</em></h2>
+      <p class="lead">Brands spend heavily to get a first order, then go quiet, or blast the same discount to everyone until people unsubscribe. The revenue is already sitting in your list. It just isn't being asked for properly.</p>
+    </div>
+    <div class="compare">
+      <div class="col old r">
+        <h3>The old way</h3>
+        <ul>
+          <li>Random discount blasts whenever sales feel slow</li>
+          <li>A popup that collects 2 to 3% of visitors, or nothing at all</li>
+          <li>Emails quietly landing in spam and nobody knows why</li>
+          <li>No follow-up after the first purchase</li>
+          <li>Pretty emails with no plan behind them</li>
+        </ul>
+      </div>
+      <div class="col new r">
+        <h3>The way I work</h3>
+        <ul>
+          <li>Lifecycle flows that sell while you sleep: welcome, cart, browse, post-purchase, win-back</li>
+          <li>Smart popups built to grow your list, not annoy visitors</li>
+          <li>Proper DNS (SPF, DKIM, DMARC) and warm-ups so you reach the inbox</li>
+          <li>Segments that send the right message to the right customer</li>
+          <li>Brand-safe copy and design that protect the way people see you</li>
+        </ul>
+      </div>
+    </div>
+    <div class="cta-row r"><a class="btn" href="#contact">Find the leaks in my email</a></div>
+  </div>
+</section>
+
+<!-- RESULTS -->
+<section id="results" style="padding-top:0">
+  <div class="wrap">
+    <div class="head r">
+      <span class="eyebrow">Results</span>
+      <h2>Proof, not promises <em>on paper.</em></h2>
+    </div>
+
+    <div class="case r">
+      <div>
+        <span class="eyebrow">Case study · E-commerce</span>
+        <h3>Babybliss: email went from a side channel to a third of the business.</h3>
+        <p>Babybliss had customers and traffic, but email wasn't pulling its weight. In 90 days, we turned it into one of the store's biggest revenue drivers.</p>
+        <div class="did">
+          <div>Welcome series</div>
+          <div>Abandoned-cart recovery flow</div>
+          <div>Signup popup and offer</div>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="from">Email share of revenue</div><div class="to">34%<sup>from 18%</sup></div><p>Of total store revenue, within 90 days.</p></div>
+        <div class="stat"><div class="from">Cart recovery</div><div class="to">22%<sup>from 12%</sup></div><p>More abandoned carts turned back into orders.</p></div>
+        <div class="stat"><div class="from">Popup opt-in rate</div><div class="to">6.4%<sup>from 2.8%</sup></div><p>More than double the sign-up rate.</p></div>
+        <div class="stat"><div class="from">Welcome open rate</div><div class="to">48%</div><p>New subscribers actually reading the first hello.</p></div>
+      </div>
+    </div>
+
+    <div class="brands">
+      <div class="brand-card r"><b>T-Space Mall</b><span>Email marketing</span></div>
+      <div class="brand-card r"><b>The Travel Bra Company</b><span>Email marketing</span></div>
+      <div class="brand-card r"><b>Shanaè Monèt</b><span>Email marketing</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- STORY -->
+<section class="story" id="story">
+  <div class="wrap story-grid">
+    <div class="portrait r">
+      <div class="frame">
+        <!-- Replace with her photo: <img src="oyindamola.jpg" alt="Oyindamola Ogunniran"> -->
+        <span class="initial">O</span>
+      </div>
+      <div class="sig">
+        <b>Oyindamola Ogunniran</b>
+        <span>Email &amp; Retention Strategist</span>
+      </div>
+    </div>
+
+    <div>
+      <div class="head r" style="margin-bottom:36px">
+        <span class="eyebrow">My story</span>
+        <h2>I didn't start in strategy. <em>I started behind the scenes.</em></h2>
+      </div>
+      <div class="chapters">
+        <div class="chapter r">
+          <span class="step">Where I started</span>
+          <h3>Close to the founders, close to the problem</h3>
+          <p>My first work online was supporting business owners behind the scenes: keeping things running, then designing their emails. Being that close to the day-to-day, I kept seeing the same thing. Brands were spending money to get customers, then forgetting about them after the first purchase.</p>
+          <p>Beautiful emails weren't fixing that. A plan was. So I stopped thinking about emails one at a time and started thinking about the whole customer journey.</p>
+        </div>
+        <div class="chapter r">
+          <span class="step">Where I am now</span>
+          <h3>Turning first-time buyers into repeat customers</h3>
+          <p>Today I help e-commerce, DTC and B2B brands build email as a real revenue channel: the flows, the list growth, the segments and the technical setup that makes sure it all reaches the inbox. With Babybliss, email grew from 18% to 34% of total store revenue in 90 days.</p>
+          <p>I'm a strategist who can also design and fix DNS, which means nothing gets lost between "the plan" and "the send."</p>
+        </div>
+        <div class="chapter r">
+          <span class="step">Where I'm going</span>
+          <h3>Becoming the retention partner growing brands keep</h3>
+          <p>I want to be the person founders call when they're ready to stop chasing new customers and start keeping the ones they have, and to grow alongside a small number of brands over years, not weeks.</p>
+          <p class="quote">Your customer list is your most valuable asset. I want to help you build it.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROMISE -->
+<section class="promise" id="promise">
+  <div class="wrap">
+    <div class="head r" style="position:relative;z-index:1">
+      <span class="eyebrow">My promise to you</span>
+      <h2>Here's exactly what you get <em style="color:var(--gold)">when you work with me.</em></h2>
+      <p class="lead">No guesswork about what happens after you say yes.</p>
+    </div>
+    <div class="promise-grid">
+      <div class="p-item r">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></div>
+        <h3>An audit before anything else</h3>
+        <p>I review your whole account before I touch it, so we fix the leaks first instead of adding more noise.</p>
+      </div>
+      <div class="p-item r">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19V5M4 19h16M8 15l3-4 3 2 5-6"/></svg></div>
+        <h3>Reports in plain language</h3>
+        <p>Revenue, repeat purchases and what I'm doing next. No jargon, no vanity numbers.</p>
+      </div>
+      <div class="p-item r">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+        <h3>A reply within 24 hours</h3>
+        <p>On working days, you'll never wonder where things stand or chase me for an update.</p>
+      </div>
+      <div class="p-item r">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3Z"/></svg></div>
+        <h3>Emails that protect your brand</h3>
+        <p>No spamming your list with endless discounts. Every send should make people like you more, not less.</p>
+      </div>
+      <div class="p-item r">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></div>
+        <h3>Your account, your data</h3>
+        <p>Everything I build stays yours. If we ever stop working together, you keep every flow, form and segment.</p>
+      </div>
+      <div class="p-item r">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12h16M12 4v16"/></svg></div>
+        <h3>Strategy and execution, one person</h3>
+        <p>Plan, copy, design and technical setup, handled together, so nothing gets lost in a handoff.</p>
+      </div>
+    </div>
+    <div class="pledge r">
+      <p>"I treat your email channel like it's my own business. If something isn't working, you'll hear it from me first, with a plan to fix it."<small>Oyindamola Ogunniran</small></p>
+      <a class="btn" href="#contact">Start with a free audit</a>
+    </div>
+  </div>
+</section>
+
+<!-- OFFERS -->
+<section id="work">
+  <div class="wrap">
+    <div class="head r">
+      <span class="eyebrow">Three ways to work together</span>
+      <h2>Start small. <em>Grow together.</em></h2>
+      <p class="lead">Every partnership starts by understanding where your email is today. From there, we build what's missing and keep it growing.</p>
+    </div>
+    <div class="offers">
+      <div class="offer r">
+        <div class="num">01</div>
+        <h3>Audit</h3>
+        <span class="kind">Fixed-price review</span>
+        <p>A clear look at what's working, what's leaking and what to fix first.</p>
+        <ul>
+          <li>Flows, forms and segments reviewed</li>
+          <li>Deliverability and DNS health check</li>
+          <li>A prioritised action plan you can act on</li>
+        </ul>
+        <a class="go" href="#contact">Request an audit →</a>
+      </div>
+      <div class="offer feat r">
+        <span class="badge">Recommended</span>
+        <div class="num">02</div>
+        <h3>Build</h3>
+        <span class="kind">Core system setup</span>
+        <p>The revenue engine every e-commerce brand needs, set up properly.</p>
+        <ul>
+          <li>Welcome, abandoned cart, browse abandonment, post-purchase and win-back flows</li>
+          <li>High-converting signup popups</li>
+          <li>SPF, DKIM and DMARC set up, plus warm-up</li>
+          <li>On-brand email design and copy</li>
+        </ul>
+        <a class="go" href="#contact">Build my system →</a>
+      </div>
+      <div class="offer r">
+        <div class="num">03</div>
+        <h3>Grow</h3>
+        <span class="kind">Monthly retainer</span>
+        <p>Your email channel, run like it's my own business, every month.</p>
+        <ul>
+          <li>Campaign planning, copy and design</li>
+          <li>A/B testing and flow optimisation</li>
+          <li>Monthly plain-language reporting</li>
+        </ul>
+        <a class="go" href="#contact">Let's talk growth →</a>
+      </div>
+    </div>
+    <div class="flow r"><b>Audit</b><i>→</i><b>Build</b><i>→</i><b>Grow</b><span>· start wherever you are today</span></div>
+  </div>
+</section>
+
+<!-- TOOLKIT -->
+<div class="tools">
+  <div class="wrap tools-in">
+    <div class="r">
+      <span class="eyebrow">Toolkit</span>
+      <h2 style="font-size:clamp(1.8rem,3.4vw,2.5rem);margin-top:12px">The platforms I know inside out.</h2>
+      <p class="lead" style="margin-top:14px">Already on one of these? I'll work inside your existing setup. No migrations unless they'll pay for themselves.</p>
+    </div>
+    <div class="tool-grid r">
+      <div class="tool">Klaviyo<span>Email &amp; SMS</span></div>
+      <div class="tool">Shopify<span>Store</span></div>
+      <div class="tool">Omnisend<span>Email</span></div>
+      <div class="tool">GoHighLevel<span>B2B funnels</span></div>
+      <div class="tool">Figma<span>Design</span></div>
+      <div class="tool">Zapier<span>Automation</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- FAQ -->
+<section id="faq" style="background:var(--bg-2)">
+  <div class="wrap faq-grid">
+    <div class="r">
+      <span class="eyebrow">FAQ</span>
+      <h2 style="margin-top:14px">Questions founders <em>usually ask.</em></h2>
+      <div class="cta-row"><a class="btn" href="#contact">Ask me directly</a></div>
+    </div>
+    <div class="r">
+      <details open>
+        <summary>How much does it cost?</summary>
+        <p>The Audit is a fixed price, so you know the number before we start. Build and Grow are quoted after a short call, based on your list size, your platform and how much needs fixing. The free audit call is where we figure out which fits.</p>
+      </details>
+      <details>
+        <summary>How soon will I see results?</summary>
+        <p>Core flows like welcome and abandoned cart start working as soon as they're live, because they catch customers you're already getting. Bigger shifts take a few months. Babybliss saw email grow from 18% to 34% of revenue in 90 days.</p>
+      </details>
+      <details>
+        <summary>Which platforms do you work with?</summary>
+        <p>Mainly Klaviyo and Omnisend on Shopify stores, and GoHighLevel for B2B funnels. If you're on something else, ask. I'll tell you honestly whether I'm the right fit.</p>
+      </details>
+      <details>
+        <summary>Do I have to sign a long contract?</summary>
+        <p>No. Audit and Build are one-off projects. Grow is a monthly partnership, and we agree the terms together before we start.</p>
+      </details>
+      <details>
+        <summary>Do you work with small brands?</summary>
+        <p>Yes. If you have products people love and a list you're not making the most of, we can work together. Smaller brands often see the fastest gains, because the basics haven't been set up yet.</p>
+      </details>
+      <details>
+        <summary>Why do my emails go to spam?</summary>
+        <p>Usually it's missing or broken DNS records (SPF, DKIM, DMARC), a cold sending domain, or emailing people who stopped opening long ago. It's one of the first things I check, and one of the most common things I fix.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final" id="contact" style="padding-top:110px">
+  <div class="wrap">
+    <div class="final-card r">
+      <span class="eyebrow">Free email audit</span>
+      <h2>Let's find the revenue hiding in your list.</h2>
+      <p class="lead">Send me your store link and the platform you use. I'll look at your setup and come back with the three biggest opportunities I see, free and with no pressure.</p>
+      <div class="cta-row">
+        <a class="btn" href="mailto:ogunniranoyindamola4567@gmail.com?subject=Free%20email%20audit%20request&body=Hi%20Oyindamola%2C%0A%0AStore%20link%3A%20%0AEmail%20platform%3A%20%0AWhat%20I'd%20like%20help%20with%3A%20%0A">Get my free email audit
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="contact-line">
+        <a href="mailto:ogunniranoyindamola4567@gmail.com">ogunniranoyindamola4567@gmail.com</a>
+        <span>Replies within 24 hours on working days</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© 2026 Oyindamola Ogunniran · Email &amp; Retention Strategist</span>
+    <span>E-commerce · DTC · B2B</span>
+  </div>
+</footer>
+
+<script>
+  const nav=document.getElementById('nav');
+  addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>10),{passive:true});
+  const io=new IntersectionObserver(es=>es.forEach(e=>{
+    if(!e.isIntersecting)return;
+    e.target.classList.add('in');
+    e.target.querySelectorAll('.fill').forEach(f=>f.style.width=f.dataset.w+'%');
+    io.unobserve(e.target);
+  }),{threshold:.12});
+  document.querySelectorAll('.r').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
