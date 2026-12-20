@@ -99,10 +99,10 @@ export function HowItWorks() {
 
 /* ---------- Who it's for ---------- */
 const SEGMENTS = [
-  { key: 'em', icon: Zap, label: 'Electrical & mechanical', who: 'Installation contractors bidding for hospitals, schools, estates and industrial sites.', pain: 'Tenders mix technical specs, COREN and personnel requirements with long compliance lists and BOQ formats.', use: 'Upload the tender and BOQ, assign certificates to the admin lead and the methodology to the engineer, track readiness daily.', win: 'Technical work gets judged on its merit because the pass/fail list is closed early.' },
-  { key: 'build', icon: HardHat, label: 'Construction', who: 'Small and mid-size builders bidding for public works and private developments.', pain: 'Bid securities, site visits, addenda and validity periods are spread across 100+ pages and several documents.', use: 'Every date goes on one timeline with reminders; addenda are compared to the original so changes are flagged.', win: 'No missed site visit or clarification window, no outdated BOQ format.' },
-  { key: 'it', icon: Laptop, label: 'IT & consulting', who: 'Firms answering RFPs for systems, advisory and managed services.', pain: 'Scored criteria and weightings decide the win, but the response often follows the firm’s template, not the evaluator’s.', use: 'The response outline follows the evaluation order and weights, with gaps shown before drafting starts.', win: 'A proposal an evaluator can score line by line.' },
-  { key: 'supply', icon: Truck, label: 'Supplies & logistics', who: 'Suppliers responding to RFQs and framework tenders from agencies and corporates.', pain: 'Many short RFQs, each with its own documents, delivery terms and deadlines.', use: 'Scan each RFQ in seconds, reuse your document vault, and see every open deadline across tenders.', win: 'More bids submitted, fewer rejected on paperwork.' },
+  { key: 'em', img: '/images/electrician.jpg', alt: 'An electrician in a hard hat testing wiring at a distribution board', icon: Zap, label: 'Electrical & mechanical', who: 'Installation contractors bidding for hospitals, schools, estates and industrial sites.', pain: 'Tenders mix technical specs, COREN and personnel requirements with long compliance lists and BOQ formats.', use: 'Upload the tender and BOQ, assign certificates to the admin lead and the methodology to the engineer, track readiness daily.', win: 'Technical work gets judged on its merit because the pass/fail list is closed early.' },
+  { key: 'build', img: '/images/construction.jpg', alt: 'Construction workers in hi-vis vests on a reinforced concrete deck', icon: HardHat, label: 'Construction', who: 'Small and mid-size builders bidding for public works and private developments.', pain: 'Bid securities, site visits, addenda and validity periods are spread across 100+ pages and several documents.', use: 'Every date goes on one timeline with reminders; addenda are compared to the original so changes are flagged.', win: 'No missed site visit or clarification window, no outdated BOQ format.' },
+  { key: 'it', img: '/images/drawings.jpg', alt: 'An engineer marking up technical drawings at a desk', icon: Laptop, label: 'IT & consulting', who: 'Firms answering RFPs for systems, advisory and managed services.', pain: 'Scored criteria and weightings decide the win, but the response often follows the firm’s template, not the evaluator’s.', use: 'The response outline follows the evaluation order and weights, with gaps shown before drafting starts.', win: 'A proposal an evaluator can score line by line.' },
+  { key: 'supply', img: '/images/signing.jpg', alt: 'A hand signing a bid document', icon: Truck, label: 'Supplies & logistics', who: 'Suppliers responding to RFQs and framework tenders from agencies and corporates.', pain: 'Many short RFQs, each with its own documents, delivery terms and deadlines.', use: 'Scan each RFQ in seconds, reuse your document vault, and see every open deadline across tenders.', win: 'More bids submitted, fewer rejected on paperwork.' },
 ];
 export function WhoFor() {
   const [seg, setSeg] = useState(SEGMENTS[0].key);
@@ -117,12 +117,18 @@ export function WhoFor() {
             <button key={x.key} role="tab" aria-selected={seg === x.key} onClick={() => setSeg(x.key)} className={`flex items-center gap-2 rounded-full border px-4 py-2.5 text-sm transition ${seg === x.key ? 'border-ink bg-ink text-paper' : 'border-line hover:border-ink'}`}><x.icon size={16} /> {x.label}</button>
           ))}
         </div>
-        <div key={seg} className="reveal is-in mt-6 grid gap-4 md:grid-cols-4">
+        <div key={seg} className="mt-6 grid gap-4 lg:grid-cols-12">
+          <figure className="relative overflow-hidden rounded-2xl lg:col-span-4" style={{ animation: 'fadeUp .6s cubic-bezier(.23,1,.32,1) both' }}>
+            <img src={s.img} alt={s.alt} loading="lazy" width="1200" height="800" className="h-64 w-full object-cover transition-transform duration-[1.2s] hover:scale-105 lg:h-full" />
+            <figcaption className="absolute bottom-3 left-3 rounded-full bg-black/55 px-3 py-1 text-xs text-white backdrop-blur">{s.label}</figcaption>
+          </figure>
+        <div className="grid gap-4 sm:grid-cols-2 lg:col-span-8">
           {[['Who they are', s.who], ['The problem', s.pain], ['How they use Tenderwise', s.use], ['What changes', s.win]].map(([h, b], i) => (
             <div key={h} className={`rounded-2xl p-6 ${i === 3 ? 'bg-go text-white' : 'border border-line bg-card'}`} style={{ animation: `fadeUp .6s cubic-bezier(.23,1,.32,1) ${i * 80}ms both` }}>
               <p className={`font-mono text-[11px] ${i === 3 ? 'text-white/70' : 'text-muted'}`}>{h}</p><p className="mt-3 text-[15px] leading-relaxed">{b}</p>
             </div>
           ))}
+        </div>
         </div>
         <style>{'@keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}'}</style>
       </div>

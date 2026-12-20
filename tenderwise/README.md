@@ -44,3 +44,7 @@ npm run build      # client build + SSR build + prerender to dist/
 Browsers: current Chrome, Edge, Firefox and Safari (iOS 15+). The scanner needs a browser with ES modules and Web Workers.
 
 See `docs/` for the LinkedIn kit, banner spec, Activate answers and pre-deployment checklist.
+
+## Image credits
+
+Photos in `public/images/` are from Unsplash, used under the Unsplash License: electrician (photo-1621905251189), construction site (photo-1504307651254), engineering drawings (photo-1503387762), document signing (photo-1450101499163).
